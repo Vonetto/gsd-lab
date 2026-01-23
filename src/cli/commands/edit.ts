@@ -2,6 +2,7 @@ import { Command } from "commander";
 import inquirer from "inquirer";
 import { getIdeaById, resolveIdeaId, updateIdea } from "../../db/index";
 import { normalizeTags } from "../../core/idea";
+import { ricePrompt } from "../utils/rice";
 
 export function registerEditCommand(program: Command): void {
   program
@@ -42,30 +43,10 @@ export function registerEditCommand(program: Command): void {
           type: "input",
           default: existing.tags.join(", "),
         },
-        {
-          name: "reach",
-          message: "Reach (1-5):",
-          type: "number",
-          default: existing.reach,
-        },
-        {
-          name: "impact",
-          message: "Impact (1-5):",
-          type: "number",
-          default: existing.impact,
-        },
-        {
-          name: "confidence",
-          message: "Confidence (1-5):",
-          type: "number",
-          default: existing.confidence,
-        },
-        {
-          name: "effort",
-          message: "Effort (1-5):",
-          type: "number",
-          default: existing.effort,
-        },
+        ricePrompt("reach", "Reach (1-5):", existing.reach),
+        ricePrompt("impact", "Impact (1-5):", existing.impact),
+        ricePrompt("confidence", "Confidence (1-5):", existing.confidence),
+        ricePrompt("effort", "Effort (1-5):", existing.effort),
       ]);
 
       const updated = updateIdea(resolvedId, {

@@ -2,6 +2,7 @@ import { Command } from "commander";
 import inquirer from "inquirer";
 import { createIdea } from "../../db/index";
 import { normalizeTags } from "../../core/idea";
+import { ricePrompt } from "../utils/rice";
 
 export function registerAddCommand(program: Command): void {
   program
@@ -25,30 +26,10 @@ export function registerAddCommand(program: Command): void {
           message: "Tags (comma separated):",
           type: "input",
         },
-        {
-          name: "reach",
-          message: "Reach (1-5):",
-          type: "number",
-          validate: (v: number) => (Number.isInteger(v) && v >= 1 && v <= 5 ? true : "Use 1-5"),
-        },
-        {
-          name: "impact",
-          message: "Impact (1-5):",
-          type: "number",
-          validate: (v: number) => (Number.isInteger(v) && v >= 1 && v <= 5 ? true : "Use 1-5"),
-        },
-        {
-          name: "confidence",
-          message: "Confidence (1-5):",
-          type: "number",
-          validate: (v: number) => (Number.isInteger(v) && v >= 1 && v <= 5 ? true : "Use 1-5"),
-        },
-        {
-          name: "effort",
-          message: "Effort (1-5):",
-          type: "number",
-          validate: (v: number) => (Number.isInteger(v) && v >= 1 && v <= 5 ? true : "Use 1-5"),
-        },
+        ricePrompt("reach", "Reach (1-5):"),
+        ricePrompt("impact", "Impact (1-5):"),
+        ricePrompt("confidence", "Confidence (1-5):"),
+        ricePrompt("effort", "Effort (1-5):"),
       ]);
 
       const idea = createIdea({

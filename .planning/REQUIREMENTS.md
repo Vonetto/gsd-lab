@@ -7,7 +7,7 @@
 
 ### Capture (CAPT)
 
-- [ ] **CAPT-01**: User can create an idea via CLI with title, description, and tags
+- [x] **CAPT-01**: User can create an idea via CLI with title, description, and tags
 - [ ] **CAPT-02**: User can create an idea via local web form
 
 ### Editing (EDIT)
@@ -17,7 +17,7 @@
 
 ### Scoring & Prioritization (RICE)
 
-- [ ] **RICE-01**: RICE fields are 1–5 and score = (Reach * Impact * Confidence) / Effort
+- [x] **RICE-01**: RICE fields are 1–5 and score = (Reach * Impact * Confidence) / Effort
 - [ ] **RICE-02**: User can sort ideas by score
 
 ### Search & Filter (FIND)
@@ -27,8 +27,8 @@
 
 ### Storage (DATA)
 
-- [ ] **DATA-01**: Ideas persist in SQLite at ~/.idea-forge/ideas.db
-- [ ] **DATA-02**: CLI and web read/write the same datastore
+- [x] **DATA-01**: Ideas persist in SQLite at ~/.idea-forge/ideas.db
+- [x] **DATA-02**: CLI and web read/write the same datastore
 
 ### Local Server (SERV)
 
@@ -68,16 +68,16 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CAPT-01 | Phase 1 | Pending |
+| CAPT-01 | Phase 1 | Complete |
 | CAPT-02 | Phase 2 | Pending |
 | EDIT-01 | Phase 2 | Pending |
 | EDIT-02 | Phase 2 | Pending |
-| RICE-01 | Phase 1 | Pending |
+| RICE-01 | Phase 1 | Complete |
 | RICE-02 | Phase 2 | Pending |
 | FIND-01 | Phase 3 | Pending |
 | FIND-02 | Phase 3 | Pending |
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
+| DATA-02 | Phase 1 | Complete |
 | SERV-01 | Phase 2 | Pending |
 | EXPT-01 | Phase 3 | Pending |
 | EXPT-02 | Phase 3 | Pending |
