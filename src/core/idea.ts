@@ -48,14 +48,11 @@ export function tagsFromStorage(value: string | null): string[] {
   }
 }
 
+import { validateRiceValues } from "./score";
+
 export function validateIdeaInput(input: IdeaInput): void {
   if (!input.title || input.title.trim().length === 0) {
     throw new Error("Title is required");
   }
-  const values = [input.reach, input.impact, input.confidence, input.effort];
-  for (const v of values) {
-    if (!Number.isInteger(v) || v < 1 || v > 5) {
-      throw new Error("RICE values must be integers between 1 and 5");
-    }
-  }
+  validateRiceValues(input.reach, input.impact, input.confidence, input.effort);
 }
