@@ -12,7 +12,7 @@ Ship a local-first idea capture and prioritization tool by establishing a shared
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation + CLI** - Shared core, SQLite schema, and CLI capture/list
+- [x] **Phase 1: Foundation + CLI** - Shared core, SQLite schema, and CLI capture/list
 - [ ] **Phase 2: Local Server + List UI** - Serve local UI with inline editing and sorting
 - [ ] **Phase 3: Search + Filter** - Text search and tag filtering in UI
 - [ ] **Phase 4: Export** - CSV/JSON export from CLI
@@ -30,9 +30,9 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: Define schema + migrations and shared domain module
-- [ ] 01-02: Implement CLI add/list commands using shared core
-- [ ] 01-03: Implement RICE scoring rules and validation
+- [x] 01-01: Define schema + migrations and shared domain module
+- [x] 01-02: Implement CLI add/list commands using shared core
+- [x] 01-03: Implement RICE scoring rules and validation
 
 ### Phase 2: Local Server + List UI
 **Goal**: Serve local web UI with list view and inline editing
@@ -81,7 +81,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation + CLI | 0/3 | Not started | - |
+| 1. Foundation + CLI | 3/3 | Complete | 2026-01-23 |
 | 2. Local Server + List UI | 0/3 | Not started | - |
 | 3. Search + Filter | 0/2 | Not started | - |
 | 4. Export | 0/1 | Not started | - |
