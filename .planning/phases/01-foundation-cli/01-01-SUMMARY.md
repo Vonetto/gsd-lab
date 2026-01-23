@@ -75,11 +75,24 @@ Each task was committed atomically:
 
 ## Deviations from Plan
 
-None - plan executed exactly as written.
+### Auto-fixed Issues
+
+**1. [Rule 3 - Blocking] TypeScript type error in migration reader**
+- **Found during:** Build verification
+- **Issue:** better-sqlite3 `all()` returned `unknown[]`, causing TS type error
+- **Fix:** Cast rows to `{ id: string }[]` before mapping
+- **Files modified:** src/db/migrate.ts
+- **Verification:** tsc should compile after fix
+- **Committed in:** 877c005 (fix)
+
+---
+
+**Total deviations:** 1 auto-fixed (blocking)
+**Impact on plan:** Necessary for TypeScript build; no scope change.
 
 ## Issues Encountered
 
-None.
+TypeScript build failed due to typing mismatch; fixed with explicit cast.
 
 ## User Setup Required
 
