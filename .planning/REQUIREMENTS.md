@@ -22,8 +22,8 @@
 
 ### Search & Filter (FIND)
 
-- [ ] **FIND-01**: User can search by text across title/description
-- [ ] **FIND-02**: User can filter by tag
+- [x] **FIND-01**: User can search by text across title/description
+- [x] **FIND-02**: User can filter by tag
 
 ### Storage (DATA)
 
@@ -74,8 +74,8 @@
 | EDIT-02 | Phase 2 | Complete |
 | RICE-01 | Phase 1 | Complete |
 | RICE-02 | Phase 2 | Complete |
-| FIND-01 | Phase 3 | Pending |
-| FIND-02 | Phase 3 | Pending |
+| FIND-01 | Phase 3 | Complete |
+| FIND-02 | Phase 3 | Complete |
 | DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 1 | Complete |
 | SERV-01 | Phase 2 | Complete |

@@ -33,6 +33,10 @@ export function normalizeTags(input?: string[] | string | null): string[] {
     .filter(Boolean);
 }
 
+export function normalizeTagKey(value: string): string {
+  return value.trim().toLowerCase();
+}
+
 export function tagsToStorage(tags: string[]): string {
   return JSON.stringify(tags);
 }

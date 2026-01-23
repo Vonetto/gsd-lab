@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-01-23)
 
 **Core value:** Capture and prioritize ideas fast so the next build choice is obvious.
-**Current focus:** Phase 3: Search + Filter
+**Current focus:** Phase 4: Export
 
 ## Current Position
 
-Phase: 2 of 4 (Local Server + List UI)
-Plan: 3 of 3 in current phase
+Phase: 3 of 4 (Search + Filter)
+Plan: 2 of 2 in current phase
 Status: Phase verified
-Last activity: 2026-01-23 — Verified Phase 2 UAT (server + UI)
+Last activity: 2026-01-23 — Verified Phase 3 UAT (search + filter)
 
-Progress: [██████░░░░] 50%
+Progress: [████████░░] 75%
 
 ## Performance Metrics
 
@@ -29,9 +29,10 @@ Progress: [██████░░░░] 50%
 |-------|-------|-------|----------|
 | 1 | 3 | 3 | 25 min |
 | 2 | 3 | 3 | 30 min |
+| 3 | 2 | 2 | 20 min |
 
 **Recent Trend:**
-- Last 5 plans: 25 min, 15 min, 35 min, 40 min, 20 min
+- Last 5 plans: 15 min, 35 min, 40 min, 20 min, 15 min
 - Trend: Stable
 
 *Updated after each plan completion*

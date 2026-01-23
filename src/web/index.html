@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Idea Forge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="panel">
+        <div class="panel__header">
+          <div class="logo">
+            <span class="logo__mark">IF</span>
+            <div>
+              <h2>Idea Forge</h2>
+              <p>Local-first idea capture and prioritization.</p>
+            </div>
+          </div>
+        </div>
+
+        <form id="idea-form" class="panel__form">
+          <h3>Create Idea</h3>
+
+          <label class="field">
+            <span>Title</span>
+            <input id="title" name="title" type="text" placeholder="Ship focus mode" required />
+          </label>
+
+          <label class="field">
+            <span>Description (optional)</span>
+            <textarea id="description" name="description" rows="3" placeholder="Short rationale or context"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Tags (comma separated)</span>
+            <input id="tags" name="tags" type="text" placeholder="growth, infra, ux" />
+          </label>
+
+          <div class="grid">
+            <label class="field">
+              <span>Reach</span>
+              <input id="reach" name="reach" type="number" min="1" max="5" value="3" required />
+            </label>
+            <label class="field">
+              <span>Impact</span>
+              <input id="impact" name="impact" type="number" min="1" max="5" value="3" required />
+            </label>
+            <label class="field">
+              <span>Confidence</span>
+              <input id="confidence" name="confidence" type="number" min="1" max="5" value="3" required />
+            </label>
+            <label class="field">
+              <span>Effort</span>
+              <input id="effort" name="effort" type="number" min="1" max="5" value="3" required />
+            </label>
+          </div>
+
+          <p id="form-error" class="form__error" role="alert"></p>
+
+          <button type="submit" class="button">Add idea</button>
+        </form>
+
+        <div class="panel__footer">
+          <div class="signal">
+            <span class="signal__dot"></span>
+            <span id="sync-status">Ready</span>
+          </div>
+          <p class="panel__hint">Scores update automatically once an idea is saved.</p>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="main__header">
+          <div>
+            <h1>Ideas</h1>
+            <p class="subtitle">Search, filter, and edit your list in real time.</p>
+          </div>
+          <div class="main__meta">
+            <span id="idea-count" class="pill">0 resultados</span>
+          </div>
+        </header>
+
+        <div class="search-area">
+          <div class="search-bar">
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Buscar ideas..."
+              aria-label="Buscar ideas"
+            />
+            <button id="clear-filters" class="button button--ghost" type="button">Limpiar filtros</button>
+          </div>
+          <div id="active-tags" class="active-tags"></div>
+          <div id="tag-cloud" class="tag-cloud"></div>
+        </div>
+
+        <section id="idea-list" class="idea-list"></section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
