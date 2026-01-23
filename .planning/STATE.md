@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-01-23)
 
 **Core value:** Capture and prioritize ideas fast so the next build choice is obvious.
-**Current focus:** Phase 2: Local Server + List UI
+**Current focus:** Phase 3: Search + Filter
 
 ## Current Position
 
-Phase: 1 of 4 (Foundation + CLI)
+Phase: 2 of 4 (Local Server + List UI)
 Plan: 3 of 3 in current phase
 Status: Phase verified
-Last activity: 2026-01-23 — Verified Phase 1 UAT (CLI + RICE validation)
+Last activity: 2026-01-23 — Verified Phase 2 UAT (server + UI)
 
-Progress: [███░░░░░░░] 33%
+Progress: [██████░░░░] 50%
 
 ## Performance Metrics
 
@@ -28,9 +28,10 @@ Progress: [███░░░░░░░] 33%
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1 | 3 | 3 | 25 min |
+| 2 | 3 | 3 | 30 min |
 
 **Recent Trend:**
-- Last 5 plans: 25 min, 15 min, 35 min
+- Last 5 plans: 25 min, 15 min, 35 min, 40 min, 20 min
 - Trend: Stable
 
 *Updated after each plan completion*

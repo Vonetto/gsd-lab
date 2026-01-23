@@ -8,17 +8,17 @@
 ### Capture (CAPT)
 
 - [x] **CAPT-01**: User can create an idea via CLI with title, description, and tags
-- [ ] **CAPT-02**: User can create an idea via local web form
+- [x] **CAPT-02**: User can create an idea via local web form
 
 ### Editing (EDIT)
 
-- [ ] **EDIT-01**: User can edit title/description/tags inline in the web list
-- [ ] **EDIT-02**: User can edit RICE fields inline and see score update
+- [x] **EDIT-01**: User can edit title/description/tags inline in the web list
+- [x] **EDIT-02**: User can edit RICE fields inline and see score update
 
 ### Scoring & Prioritization (RICE)
 
 - [x] **RICE-01**: RICE fields are 1–5 and score = (Reach * Impact * Confidence) / Effort
-- [ ] **RICE-02**: User can sort ideas by score
+- [x] **RICE-02**: User can sort ideas by score
 
 ### Search & Filter (FIND)
 
@@ -32,7 +32,7 @@
 
 ### Local Server (SERV)
 
-- [ ] **SERV-01**: User can run a local server via `idea serve` and open UI on localhost
+- [x] **SERV-01**: User can run a local server via `idea serve` and open UI on localhost
 
 ### Export (EXPT)
 
@@ -69,16 +69,16 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | CAPT-01 | Phase 1 | Complete |
-| CAPT-02 | Phase 2 | Pending |
-| EDIT-01 | Phase 2 | Pending |
-| EDIT-02 | Phase 2 | Pending |
+| CAPT-02 | Phase 2 | Complete |
+| EDIT-01 | Phase 2 | Complete |
+| EDIT-02 | Phase 2 | Complete |
 | RICE-01 | Phase 1 | Complete |
-| RICE-02 | Phase 2 | Pending |
+| RICE-02 | Phase 2 | Complete |
 | FIND-01 | Phase 3 | Pending |
 | FIND-02 | Phase 3 | Pending |
 | DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 1 | Complete |
-| SERV-01 | Phase 2 | Pending |
+| SERV-01 | Phase 2 | Complete |
 | EXPT-01 | Phase 3 | Pending |
 | EXPT-02 | Phase 3 | Pending |
 
