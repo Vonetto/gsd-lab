@@ -98,7 +98,17 @@ Each task was committed atomically:
 
 ---
 
-**Total deviations:** 1 auto-fixed (blocking)
+**2. [Rule 2 - Missing Critical] Short IDs not accepted by edit/delete**
+- **Found during:** Verify-work (user tried `idea edit <short-id>`)
+- **Issue:** `idea list` shows truncated ids, but edit/delete required full UUID
+- **Fix:** Added id-prefix resolution in DB layer and CLI commands
+- **Files modified:** src/db/index.ts, src/cli/commands/edit.ts, src/cli/commands/delete.ts
+- **Verification:** edit/delete accept unique prefix; error on ambiguous prefix
+- **Committed in:** 682176f (fix)
+
+---
+
+**Total deviations:** 2 auto-fixed (blocking, missing critical)
 **Impact on plan:** Necessary for build to succeed; no scope change.
 
 ## Issues Encountered
