@@ -8,9 +8,8 @@ const MIGRATIONS = [
 
 export function runMigrations(db: Database.Database): void {
   db.exec("CREATE TABLE IF NOT EXISTS schema_migrations (id TEXT PRIMARY KEY, applied_at TEXT NOT NULL)");
-  const applied = new Set(
-    db.prepare("SELECT id FROM schema_migrations").all().map((r: { id: string }) => r.id)
-  );
+  const rows = db.prepare("SELECT id FROM schema_migrations").all() as Array<{ id: string }>;
+  const applied = new Set(rows.map((r) => r.id));
 
   for (const m of MIGRATIONS) {
     if (applied.has(m.id)) continue;
