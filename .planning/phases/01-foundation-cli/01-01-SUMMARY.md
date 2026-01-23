@@ -60,7 +60,7 @@ Each task was committed atomically:
 1. **Task 1: Define Idea domain model + schema** - `afcd24f` (feat)
 2. **Task 2: Implement DB path + SQLite access** - `8885edb` (feat)
 
-**Plan metadata:** `TBD` (docs: complete plan)
+**Plan metadata:** `9fd4fdf` (docs: complete plan)
 
 ## Files Created/Modified
 - `src/core/idea.ts` - Idea types and validation
