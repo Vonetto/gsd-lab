@@ -108,7 +108,17 @@ Each task was committed atomically:
 
 ---
 
-**Total deviations:** 2 auto-fixed (blocking, missing critical)
+**3. [Rule 2 - Missing Critical] updated_at displayed in UTC only**
+- **Found during:** Verify-work (user wanted local time in list view)
+- **Issue:** Table showed ISO UTC timestamps, not local time
+- **Fix:** Render updatedAt with toLocaleString() in table output
+- **Files modified:** src/utils/table.ts
+- **Verification:** list output shows local time
+- **Committed in:** d27f0dd (fix)
+
+---
+
+**Total deviations:** 3 auto-fixed (blocking, missing critical)
 **Impact on plan:** Necessary for build to succeed; no scope change.
 
 ## Issues Encountered
