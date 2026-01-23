@@ -1,6 +1,6 @@
 import { Command } from "commander";
 import inquirer from "inquirer";
-import { getIdeaById, updateIdea } from "../../db/index";
+import { getIdeaById, resolveIdeaId, updateIdea } from "../../db/index";
 import { normalizeTags } from "../../core/idea";
 
 export function registerEditCommand(program: Command): void {
@@ -8,9 +8,18 @@ export function registerEditCommand(program: Command): void {
     .command("edit <id>")
     .description("Edit an idea by id")
     .action(async (id: string) => {
-      const existing = getIdeaById(id);
+      let resolvedId: string;
+      try {
+        resolvedId = resolveIdeaId(id);
+      } catch (err) {
+        console.error(err instanceof Error ? err.message : String(err));
+        process.exit(1);
+        return;
+      }
+
+      const existing = getIdeaById(resolvedId);
       if (!existing) {
-        console.error(`No idea found with id ${id}`);
+        console.error(`No idea found with id ${resolvedId}`);
         process.exit(1);
       }
 
@@ -59,7 +68,7 @@ export function registerEditCommand(program: Command): void {
         },
       ]);
 
-      const updated = updateIdea(id, {
+      const updated = updateIdea(resolvedId, {
         title: answers.title,
         description: answers.description || null,
         tags: normalizeTags(answers.tags),

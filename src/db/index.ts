@@ -75,6 +75,24 @@ export function getIdeaById(id: string): Idea | null {
   return row ? rowToIdea(row) : null;
 }
 
+export function resolveIdeaId(idOrPrefix: string): string {
+  const dbConn = initDb();
+  const exact = dbConn.prepare("SELECT id FROM ideas WHERE id = ?").get(idOrPrefix) as { id: string } | undefined;
+  if (exact?.id) return exact.id;
+
+  const rows = dbConn
+    .prepare("SELECT id, title FROM ideas WHERE id LIKE ?")
+    .all(`${idOrPrefix}%`) as Array<{ id: string; title: string }>;
+
+  if (rows.length === 1) return rows[0].id;
+  if (rows.length === 0) {
+    throw new Error(`No idea found with id prefix ${idOrPrefix}`);
+  }
+
+  const sample = rows.slice(0, 5).map((r) => `${r.id} (${r.title})`).join(", ");
+  throw new Error(`Multiple ideas match '${idOrPrefix}'. Use a longer prefix. Matches: ${sample}`);
+}
+
 export function updateIdea(id: string, patch: Partial<IdeaInput>): Idea | null {
   const existing = getIdeaById(id);
   if (!existing) return null;
