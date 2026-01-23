@@ -19,6 +19,8 @@
   },
   "devDependencies": {
     "@types/node": "^20.11.30",
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/inquirer": "^9.0.7",
     "tsx": "^4.7.1",
     "typescript": "^5.6.3"
   }
