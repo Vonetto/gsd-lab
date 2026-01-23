@@ -86,11 +86,24 @@ Each task was committed atomically:
 
 ## Deviations from Plan
 
-None - plan executed exactly as written.
+### Auto-fixed Issues
+
+**1. [Rule 3 - Blocking] Missing TypeScript type definitions**
+- **Found during:** Task 1 (CLI build)
+- **Issue:** Build failed due to missing @types for inquirer and better-sqlite3
+- **Fix:** Added @types/inquirer and @types/better-sqlite3 to devDependencies
+- **Files modified:** package.json
+- **Verification:** tsc should compile after install
+- **Committed in:** b109cf9 (fix)
+
+---
+
+**Total deviations:** 1 auto-fixed (blocking)
+**Impact on plan:** Necessary for build to succeed; no scope change.
 
 ## Issues Encountered
 
-None.
+TypeScript build failed before adding types; fixed via devDependencies.
 
 ## User Setup Required
 
