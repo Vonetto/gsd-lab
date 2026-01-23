@@ -1,14 +1,11 @@
 import { randomUUID } from "crypto";
 import Database from "better-sqlite3";
 import { ensureDbDir, getDbPath } from "../utils/paths";
+import { calculateRice } from "../core/score";
 import { Idea, IdeaInput, normalizeTags, tagsFromStorage, tagsToStorage, validateIdeaInput } from "../core/idea";
 import { runMigrations } from "./migrate";
 
 let db: Database.Database | null = null;
-
-function calculateScoreLocal(input: IdeaInput): number {
-  return Number(((input.reach * input.impact * input.confidence) / input.effort).toFixed(2));
-}
 
 export function initDb(): Database.Database {
   if (db) return db;
@@ -41,7 +38,7 @@ export function createIdea(input: IdeaInput): Idea {
   const dbConn = initDb();
   const now = new Date().toISOString();
   const tags = normalizeTags(input.tags);
-  const score = calculateScoreLocal({ ...input, tags });
+  const score = calculateRice(input.reach, input.impact, input.confidence, input.effort);
   const id = randomUUID();
 
   dbConn
@@ -94,7 +91,7 @@ export function updateIdea(id: string, patch: Partial<IdeaInput>): Idea | null {
 
   validateIdeaInput(updated);
   const tags = normalizeTags(updated.tags);
-  const score = calculateScoreLocal({ ...updated, tags });
+  const score = calculateRice(updated.reach, updated.impact, updated.confidence, updated.effort);
   const now = new Date().toISOString();
 
   const dbConn = initDb();
