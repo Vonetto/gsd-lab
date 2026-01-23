@@ -70,7 +70,7 @@ Each task was committed atomically:
 2. **Task 2: Implement list/edit/delete and output formatting** - `c3dbe27` (feat)
 3. **Task 3: Stub serve/export commands** - `e68937e` (docs)
 
-**Plan metadata:** `TBD` (docs: complete plan)
+**Plan metadata:** `0f70c75` (docs: complete plan)
 
 ## Files Created/Modified
 - `package.json` - CLI package config
