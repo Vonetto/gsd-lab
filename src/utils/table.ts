@@ -13,12 +13,13 @@ export function renderIdeasTable(ideas: Idea[]): string {
   });
 
   for (const idea of ideas) {
+    const localUpdated = new Date(idea.updatedAt).toLocaleString();
     table.push([
       shortId(idea.id),
       idea.title,
       idea.tags.join(", "),
       idea.score.toFixed(2),
-      idea.updatedAt,
+      localUpdated,
     ]);
   }
 
