@@ -5,32 +5,32 @@
 See: .planning/PROJECT.md (updated 2026-01-23)
 
 **Core value:** Capture and prioritize ideas fast so the next build choice is obvious.
-**Current focus:** Phase 1: Foundation + CLI
+**Current focus:** Phase 2: Local Server + List UI
 
 ## Current Position
 
 Phase: 1 of 4 (Foundation + CLI)
-Plan: 2 of 3 in current phase
-Status: In progress
-Last activity: 2026-01-23 — Completed Plan 01-03 (RICE scoring)
+Plan: 3 of 3 in current phase
+Status: Phase complete
+Last activity: 2026-01-23 — Completed Plan 01-02 (CLI commands)
 
-Progress: [██████░░░░] 67%
+Progress: [███░░░░░░░] 33%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 2
-- Average duration: 20 min
-- Total execution time: 0.7 hours
+- Total plans completed: 3
+- Average duration: 25 min
+- Total execution time: 1.3 hours
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 1 | 2 | 3 | 20 min |
+| 1 | 3 | 3 | 25 min |
 
 **Recent Trend:**
-- Last 5 plans: 25 min, 15 min
+- Last 5 plans: 25 min, 15 min, 35 min
 - Trend: Stable
 
 *Updated after each plan completion*
@@ -45,6 +45,7 @@ Recent decisions affecting current work:
 - Phase 1: Tags stored as JSON in SQLite
 - Phase 1: DB path override via IDEA_FORGE_DB
 - Phase 1: RICE score rounded to 2 decimals
+- Phase 1: CLI is interactive; list defaults to table with --json
 
 ### Pending Todos
 
@@ -57,5 +58,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-01-23
-Stopped at: Completed Plan 01-03 summary
+Stopped at: Phase 1 complete; ready to plan Phase 2
 Resume file: None
