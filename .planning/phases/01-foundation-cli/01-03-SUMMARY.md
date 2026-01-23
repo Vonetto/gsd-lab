@@ -57,7 +57,7 @@ Each task was committed atomically:
 1. **Task 1: Add RICE validation + score calculation** - `db4b181` (feat)
 2. **Task 2: Persist score on writes** - `41af4a3` (feat)
 
-**Plan metadata:** `TBD` (docs: complete plan)
+**Plan metadata:** `459faf9` (docs: complete plan)
 
 ## Files Created/Modified
 - `src/core/score.ts` - RICE scoring utilities
