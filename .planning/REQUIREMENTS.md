@@ -38,7 +38,7 @@
 
 - [x] **EXPT-01**: User can export ideas to CSV
 - [x] **EXPT-02**: User can export ideas to JSON
-- [ ] **EXPT-03**: User can export ideas from the web UI (CSV/JSON)
+- [x] **EXPT-03**: User can export ideas from the web UI (CSV/JSON)
 
 ### Projects (PROJ)
 
@@ -89,7 +89,7 @@
 | SERV-01 | Phase 2 | Complete |
 | EXPT-01 | Phase 4 | Complete |
 | EXPT-02 | Phase 4 | Complete |
-| EXPT-03 | Phase 5 | Pending |
+| EXPT-03 | Phase 5 | Complete |
 | PROJ-01 | Phase 6 | Pending |
 | PROJ-02 | Phase 6 | Pending |
 | PROJ-03 | Phase 6 | Pending |

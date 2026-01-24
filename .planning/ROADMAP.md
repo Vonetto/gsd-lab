@@ -115,5 +115,5 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 | 2. Local Server + List UI | 3/3 | Verified | 2026-01-23 |
 | 3. Search + Filter | 2/2 | Verified | 2026-01-23 |
 | 4. Export (CLI) | 1/1 | Verified | 2026-01-23 |
-| 5. Export (UI) | 0/1 | Not started | - |
+| 5. Export (UI) | 1/1 | Verified | 2026-01-23 |
 | 6. Projects | 0/3 | Not started | - |

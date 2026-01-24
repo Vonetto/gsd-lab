@@ -5,16 +5,16 @@
 See: .planning/PROJECT.md (updated 2026-01-23)
 
 **Core value:** Capture and prioritize ideas fast so the next build choice is obvious.
-**Current focus:** Phase 5: Export (UI)
+**Current focus:** Phase 6: Projects
 
 ## Current Position
 
-Phase: 4 of 6 (Export - CLI)
+Phase: 5 of 6 (Export - UI)
 Plan: 1 of 1 in current phase
 Status: Phase verified
-Last activity: 2026-01-23 — Verified Phase 4 UAT (CLI export)
+Last activity: 2026-01-23 — Verified Phase 5 UAT (UI export)
 
-Progress: [█████████░] 66%
+Progress: [██████████] 83%
 
 ## Performance Metrics
 
@@ -31,9 +31,10 @@ Progress: [█████████░] 66%
 | 2 | 3 | 3 | 30 min |
 | 3 | 2 | 2 | 20 min |
 | 4 | 1 | 1 | 15 min |
+| 5 | 1 | 1 | 15 min |
 
 **Recent Trend:**
-- Last 5 plans: 35 min, 40 min, 20 min, 15 min, 15 min
+- Last 5 plans: 40 min, 20 min, 15 min, 15 min, 15 min
 - Trend: Stable
 
 *Updated after each plan completion*
