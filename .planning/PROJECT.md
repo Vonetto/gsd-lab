@@ -2,7 +2,7 @@
 
 ## What This Is
 
-Idea Forge is a local-first idea capture and prioritization tool for a solo maker. Capture ideas via a CLI or a simple local web UI, score them with RICE, and keep a prioritized list of what to build next.
+Idea Forge is a local-first idea capture and prioritization tool for a solo maker. Capture ideas via a CLI or a simple local web UI, score them with RICE, organize them by project, and keep a prioritized list of what to build next.
 
 ## Core Value
 
@@ -22,6 +22,8 @@ Capture and prioritize ideas fast so the next build choice is obvious.
 - [ ] RICE fields (Reach, Impact, Confidence, Effort) are 1–5 and compute a score
 - [ ] Persist ideas in SQLite at ~/.idea-forge/ideas.db shared by CLI + web
 - [ ] Run a local web server via `idea serve`
+- [ ] Export ideas to CSV/JSON via CLI and web UI
+- [ ] Organize ideas by project in CLI + web UI
 
 ### Out of Scope
 

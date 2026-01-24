@@ -13,9 +13,11 @@ Ship a local-first idea capture and prioritization tool by establishing a shared
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation + CLI** - Shared core, SQLite schema, and CLI capture/list
-- [ ] **Phase 2: Local Server + List UI** - Serve local UI with inline editing and sorting
-- [ ] **Phase 3: Search + Filter** - Text search and tag filtering in UI
-- [ ] **Phase 4: Export** - CSV/JSON export from CLI
+- [x] **Phase 2: Local Server + List UI** - Serve local UI with inline editing and sorting
+- [x] **Phase 3: Search + Filter** - Text search and tag filtering in UI
+- [ ] **Phase 4: Export (CLI)** - CSV/JSON export from CLI
+- [ ] **Phase 5: Export (UI)** - Download CSV/JSON from the web UI
+- [ ] **Phase 6: Projects** - Organize ideas by project in UI + CLI
 
 ## Phase Details
 
@@ -72,16 +74,46 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 04-01: Implement CSV/JSON export commands
+- [x] 04-01: Implement CSV/JSON export commands
+
+### Phase 5: Export (UI)
+**Goal**: Export ideas from the web UI
+**Depends on**: Phase 4
+**Requirements**: EXPT-03
+**Success Criteria** (what must be TRUE):
+  1. UI provides export controls with format selector and “include filters” toggle
+  2. Export triggers a browser download in selected format
+  3. When filters are included, export respects current search/tags; otherwise exports all
+**Plans**: 1 plan
+
+Plans:
+- [ ] 05-01: Add UI export controls + download behavior
+
+### Phase 6: Projects
+**Goal**: Organize ideas by project in UI + CLI
+**Depends on**: Phase 5
+**Requirements**: PROJ-01, PROJ-02, PROJ-03, PROJ-04
+**Success Criteria** (what must be TRUE):
+  1. UI shows project cards and supports entering/exiting a project
+  2. Ideas are scoped to the selected project in UI and CLI
+  3. CLI supports project selection for create/list/edit/delete
+**Plans**: 3 plans
+
+Plans:
+- [ ] 06-01: Add projects schema + migration (reset existing ideas)
+- [ ] 06-02: Add CLI project support
+- [ ] 06-03: Add UI project selection + per-project list
 
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 -> 2 -> 3 -> 4
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation + CLI | 3/3 | Verified | 2026-01-23 |
 | 2. Local Server + List UI | 3/3 | Verified | 2026-01-23 |
 | 3. Search + Filter | 2/2 | Verified | 2026-01-23 |
-| 4. Export | 0/1 | Not started | - |
+| 4. Export (CLI) | 1/1 | Verified | 2026-01-23 |
+| 5. Export (UI) | 0/1 | Not started | - |
+| 6. Projects | 0/3 | Not started | - |

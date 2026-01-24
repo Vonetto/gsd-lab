@@ -36,8 +36,16 @@
 
 ### Export (EXPT)
 
-- [ ] **EXPT-01**: User can export ideas to CSV
-- [ ] **EXPT-02**: User can export ideas to JSON
+- [x] **EXPT-01**: User can export ideas to CSV
+- [x] **EXPT-02**: User can export ideas to JSON
+- [ ] **EXPT-03**: User can export ideas from the web UI (CSV/JSON)
+
+### Projects (PROJ)
+
+- [ ] **PROJ-01**: User can create projects
+- [ ] **PROJ-02**: User can select a project and view its ideas in the UI
+- [ ] **PROJ-03**: Ideas belong to a project in UI and CLI
+- [ ] **PROJ-04**: CLI supports project selection for add/list/edit/delete
 
 ## v2 Requirements
 
@@ -79,12 +87,17 @@
 | DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 1 | Complete |
 | SERV-01 | Phase 2 | Complete |
-| EXPT-01 | Phase 3 | Pending |
-| EXPT-02 | Phase 3 | Pending |
+| EXPT-01 | Phase 4 | Complete |
+| EXPT-02 | Phase 4 | Complete |
+| EXPT-03 | Phase 5 | Pending |
+| PROJ-01 | Phase 6 | Pending |
+| PROJ-02 | Phase 6 | Pending |
+| PROJ-03 | Phase 6 | Pending |
+| PROJ-04 | Phase 6 | Pending |
 
 **Coverage:**
-- v1 requirements: 13 total
-- Mapped to phases: 13
+- v1 requirements: 18 total
+- Mapped to phases: 18
 - Unmapped: 0 ✓
 
 ---
