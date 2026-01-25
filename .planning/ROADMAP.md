@@ -15,9 +15,9 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Foundation + CLI** - Shared core, SQLite schema, and CLI capture/list
 - [x] **Phase 2: Local Server + List UI** - Serve local UI with inline editing and sorting
 - [x] **Phase 3: Search + Filter** - Text search and tag filtering in UI
-- [ ] **Phase 4: Export (CLI)** - CSV/JSON export from CLI
-- [ ] **Phase 5: Export (UI)** - Download CSV/JSON from the web UI
-- [ ] **Phase 6: Projects** - Organize ideas by project in UI + CLI
+- [x] **Phase 4: Export (CLI)** - CSV/JSON export from CLI
+- [x] **Phase 5: Export (UI)** - Download CSV/JSON from the web UI
+- [x] **Phase 6: Projects** - Organize ideas by project in UI + CLI
 
 ## Phase Details
 
@@ -47,9 +47,9 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 02-01: Implement local server + API endpoints
-- [ ] 02-02: Build list UI with inline editing
-- [ ] 02-03: Wire sorting + optimistic updates + validation feedback
+- [x] 02-01: Implement local server + API endpoints
+- [x] 02-02: Build list UI with inline editing
+- [x] 02-03: Wire sorting + optimistic updates + validation feedback
 
 ### Phase 3: Search + Filter
 **Goal**: Add text search and tag filtering to the UI
@@ -61,8 +61,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 03-01: Implement search + filter API support
-- [ ] 03-02: Implement UI search input and tag filters
+- [x] 03-01: Implement search + filter API support
+- [x] 03-02: Implement UI search input and tag filters
 
 ### Phase 4: Export
 **Goal**: Export ideas for portability
@@ -87,7 +87,7 @@ Plans:
 **Plans**: 1 plan
 
 Plans:
-- [ ] 05-01: Add UI export controls + download behavior
+- [x] 05-01: Add UI export controls + download behavior
 
 ### Phase 6: Projects
 **Goal**: Organize ideas by project in UI + CLI
@@ -100,9 +100,9 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 06-01: Add projects schema + migration (reset existing ideas)
-- [ ] 06-02: Add CLI project support
-- [ ] 06-03: Add UI project selection + per-project list
+- [x] 06-01: Add projects schema + migration (reset existing ideas)
+- [x] 06-02: Add CLI project support
+- [x] 06-03: Add UI project selection + per-project list
 
 ## Progress
 
@@ -116,4 +116,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 | 3. Search + Filter | 2/2 | Verified | 2026-01-23 |
 | 4. Export (CLI) | 1/1 | Verified | 2026-01-23 |
 | 5. Export (UI) | 1/1 | Verified | 2026-01-23 |
-| 6. Projects | 0/3 | Not started | - |
+| 6. Projects | 3/3 | Verified | 2026-01-25 |
