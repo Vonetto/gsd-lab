@@ -19,8 +19,44 @@
           </div>
         </div>
 
-        <form id="idea-form" class="panel__form">
-          <h3>Create Idea</h3>
+        <form id="project-form" class="panel__form">
+          <h3>Nuevo proyecto</h3>
+
+          <label class="field">
+            <span>Nombre</span>
+            <input id="project-name" name="name" type="text" placeholder="Mi nuevo proyecto" required />
+          </label>
+
+          <label class="field">
+            <span>Descripción (opcional)</span>
+            <textarea id="project-description" name="description" rows="3" placeholder="Contexto breve"></textarea>
+          </label>
+
+          <div class="field-row field-row--stack">
+            <label class="field">
+              <span>Color (opcional)</span>
+              <div id="project-color-picker" class="color-picker" role="group" aria-label="Selecciona un color">
+                <button class="color-swatch" type="button" data-color="auto">Auto</button>
+              </div>
+              <input id="project-color" name="color" type="hidden" />
+              <p class="field__help">Elegimos el primer color disponible si no seleccionas uno.</p>
+            </label>
+
+            <label class="field">
+              <span>Icono (opcional)</span>
+              <select id="project-icon" name="icon">
+                <option value="">Auto</option>
+              </select>
+            </label>
+          </div>
+
+          <p id="project-error" class="form__error" role="alert"></p>
+
+          <button type="submit" class="button">Crear proyecto</button>
+        </form>
+
+        <form id="idea-form" class="panel__form hidden">
+          <h3>Crear idea</h3>
 
           <label class="field">
             <span>Title</span>
@@ -58,7 +94,7 @@
 
           <p id="form-error" class="form__error" role="alert"></p>
 
-          <button type="submit" class="button">Add idea</button>
+          <button type="submit" class="button">Agregar idea</button>
         </form>
 
         <div class="panel__footer">
@@ -72,16 +108,50 @@
 
       <main class="main">
         <header class="main__header">
-          <div>
-            <h1>Ideas</h1>
-            <p class="subtitle">Search, filter, and edit your list in real time.</p>
+          <div class="header-left">
+            <button id="back-to-projects" class="button button--ghost hidden" type="button">← Proyectos</button>
+            <div>
+              <h1 id="main-title">Ideas</h1>
+              <p id="main-subtitle" class="subtitle">Search, filter, and edit your list in real time.</p>
+            </div>
           </div>
           <div class="main__meta">
             <span id="idea-count" class="pill">0 resultados</span>
+            <button id="delete-project" class="button button--danger hidden" type="button">
+              Eliminar proyecto
+            </button>
+            <div id="export-container" class="export">
+              <button id="export-toggle" class="button button--ghost" type="button">
+                Exportar
+              </button>
+              <div id="export-popover" class="export__popover">
+                <div class="export__row">
+                  <label for="export-format">Formato</label>
+                  <select id="export-format">
+                    <option value="json">JSON</option>
+                    <option value="csv">CSV</option>
+                  </select>
+                </div>
+                <div class="export__row export__row--toggle">
+                  <span>Incluir filtros</span>
+                  <label class="switch">
+                    <input id="export-include-filters" type="checkbox" checked />
+                    <span class="slider"></span>
+                  </label>
+                </div>
+                <div class="export__row">
+                  <label for="export-filename">Nombre</label>
+                  <input id="export-filename" type="text" />
+                </div>
+                <button id="export-download" class="button" type="button">
+                  Descargar
+                </button>
+              </div>
+            </div>
           </div>
         </header>
 
-        <div class="search-area">
+        <div id="search-area" class="search-area">
           <div class="search-bar">
             <input
               id="search-input"
@@ -96,7 +166,17 @@
           <div id="tag-cloud" class="tag-cloud"></div>
         </div>
 
-        <section id="idea-list" class="idea-list"></section>
+        <div id="project-view" class="project-view">
+          <div class="project-view__header">
+            <h2>Proyectos</h2>
+            <button id="new-project" class="button button--ghost" type="button">Nuevo proyecto</button>
+          </div>
+          <section id="project-list" class="project-list"></section>
+        </div>
+
+        <div id="ideas-view" class="ideas-view hidden">
+          <section id="idea-list" class="idea-list"></section>
+        </div>
       </main>
     </div>
 
